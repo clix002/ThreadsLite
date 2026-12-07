@@ -6,6 +6,14 @@
 
 ---
 
+## Capturas
+
+| Feed (Hot / New / Top) | Detalle + CodeBlock + Comentarios Recursivos |
+| :---: | :---: |
+| ![ThreadsLite Feed](./docs/feed.png) | ![ThreadsLite Thread](./docs/thread.png) |
+
+---
+
 ## Reglas de Arquitectura y Convenciones (Obligatorias)
 
 1. **Runtime y Monorepo**: Todo corre con **Bun** (`bun.lock` único en raíz, `bunx --bun`) y **Turborepo** (`turbo.json`). No usar `npm`/`npx` ni `package-lock.json`.

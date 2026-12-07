@@ -30,7 +30,10 @@ description: Project-specific clean TypeScript, Hono, Drizzle, and Bun rules for
 - **Modular Drizzle schemas**: One file per table in `src/db/schema/<table_name>.ts`, re-exported from `src/db/schema/index.ts`.
 - **Hono RPC**: Chain route handlers (`new Hono().get(...).post(...)`) and export `AppType` from `src/index.ts`.
 
-## 5. Tooling & Verification
+## 5. Frontend Architecture (`web/`)
+- **Separate logic from JSX**: Keep layouts and pages thin. Extract side effects, API/TanStack Query logic, and stateful handlers into custom hooks (`src/hooks/`) and small focused components (`src/components/`).
+
+## 6. Tooling & Verification
 
 - **Bun + Turborepo** only (`bun.lock` at root, `bunx --bun`).
 - Run `bunx --bun biome check --write` and `bunx turbo run build` after changes.
